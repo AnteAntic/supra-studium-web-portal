@@ -7,6 +7,7 @@ import { CourseStickyBar } from '@/components/ui/CourseStickyBar';
 import { CourseFooter } from '@/components/CourseFooter';
 import { CourseRecommendations } from '@/components/course/CourseRecommendations';
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb, faqSchema } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 const pdfLinks = {
   1: 'https://www.dropbox.com/scl/fi/hv3ggccj3bigoyxofngyf/raspored-1_stupanj.pdf?rlkey=8dhuv93b1aueor9438q4ngbve&dl=1',
@@ -890,6 +891,7 @@ export default function ManualTherapySchoolPage() {
                   style={{ color: 'rgba(237,233,227,0.88)' }}
                 >
                   {t.cijena}
+                  <span className="block text-caption" style={{ color: 'rgba(237,233,227,0.60)' }}>bazna cijena {t.cijena}</span>
                 </p>
                 <div className="flex flex-col md:flex-row items-end md:items-center gap-1 md:gap-0">
                   <p
@@ -897,6 +899,7 @@ export default function ManualTherapySchoolPage() {
                     style={{ color: 'rgba(237,233,227,0.88)' }}
                   >
                     {t.cijena}
+                    <span className="block text-caption" style={{ color: 'rgba(237,233,227,0.60)' }}>bazna cijena {t.cijena}</span>
                   </p>
                   <a
                     href={t.pdf}
@@ -914,6 +917,7 @@ export default function ManualTherapySchoolPage() {
             ))}
             <div style={{ borderTop: '1px solid rgba(255,255,255,0.07)' }} />
           </div>
+          <BaznaCijena iznos="jednaka navedenoj cijeni svakog stupnja" tamno className="mt-6" />
 
           <motion.div
             variants={fadeIn}

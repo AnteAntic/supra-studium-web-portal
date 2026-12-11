@@ -5,6 +5,7 @@ import { CourseStickyBar } from '@/components/ui/CourseStickyBar';
 import { CourseRecommendations } from '@/components/course/CourseRecommendations';
 import { CourseFooter } from '@/components/CourseFooter';
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb, faqSchema } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 // Documentary reveal: opacity only (02_WEB_SYSTEM.md §11).
 const fadeIn = {
@@ -189,7 +190,7 @@ const LomiLomiPage: React.FC = () => {
           { city: 'Rijeka', stage: 'Modul 1', dates: '13.–14.2.' },
           { city: 'Zagreb', stage: 'Modul 2', dates: '10.–11.4.' },
         ]}
-        price="Early Bird od 490 €"
+        price="Early Bird od 490 € · bazna cijena 540 €"
         ctaText="Prijavi se"
         ctaHref="https://tally.so/r/wA5kvD"
         theme="light"
@@ -927,6 +928,7 @@ const LomiLomiPage: React.FC = () => {
                     <p className="text-body font-normal" style={{ color: 'rgba(255,255,255,0.28)', textDecoration: 'line-through' }}>
                       Redovna cijena: {row.redovna}
                     </p>
+                    <BaznaCijena iznos={row.redovna} tamno />
                   </div>
                 ))}
               </div>
@@ -952,6 +954,7 @@ const LomiLomiPage: React.FC = () => {
                   </p>
                 </div>
               </div>
+              <BaznaCijena iznos="1.080 € (oba modula)" tamno className="mt-3" />
               <p className="text-body leading-[1.68] font-normal mt-6" style={{ color: 'rgba(255,255,255,0.40)' }}>
                 Prijave se u pravilu zatvaraju 45 dana prije početka pojedine edukacije kako bismo na vrijeme organizirali održavanje tečaja.
               </p>

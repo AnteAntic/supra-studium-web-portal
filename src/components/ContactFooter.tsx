@@ -269,6 +269,7 @@ export const ContactFooter = () => {
               { to: '/raspored', label: 'Raspored edukacija' },
               { to: '/o-ucilistu', label: 'O učilištu' },
               { to: '/kontakt', label: 'Kontakt' },
+              { to: '/cjenik', label: 'Cjenik' },
             ].map(({ to, label }) => (
               <RouterLink
                 key={to}

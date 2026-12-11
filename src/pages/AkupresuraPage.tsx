@@ -8,6 +8,7 @@ import { CourseHero } from '@/components/CourseHero';
 import { CourseFooter } from '@/components/CourseFooter';
 import { CourseRecommendations } from '@/components/course/CourseRecommendations';
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 const bonusi: { n: string; title: string; note: string; bullets?: string[]; disclaimer?: string }[] = [
   {
@@ -98,7 +99,7 @@ const AkupresuraPage = () => {
       <CourseStickyBar locations={[
       { city: "Split", dates: "15.–17.1.2027." },
       { city: "Zagreb", dates: "5.–7.2.2027." },
-    ]} price="Early Bird 460 €" ctaText="Prijavi se" ctaHref="https://tally.so/r/wA5kvD" theme="light" />
+    ]} price="Early Bird 460 € · bazna cijena 500 €" ctaText="Prijavi se" ctaHref="https://tally.so/r/wA5kvD" theme="light" />
 
       {/* Klinička observacija */}
       <section className="bg-white pt-24 pb-0">
@@ -736,8 +737,9 @@ const AkupresuraPage = () => {
                 <p className="text-body-l font-normal mb-2" style={{ color: 'rgba(0,0,0,0.32)', textDecoration: 'line-through' }}>
                   Redovna cijena: 500 €
                 </p>
+                <BaznaCijena iznos="500 €" className="mb-2" />
                 <p className="text-caption uppercase tracking-[0.16em] font-medium mb-8" style={{ color: '#B89A4F' }}>
-                  Early Bird do 01.12.2026.
+                  Early Bird za termin u Zagrebu do 23.12.2026.
                 </p>
 
                 <div style={{ borderTop: '1px solid rgba(0,0,0,0.08)' }} className="pt-7 space-y-4 mb-8">

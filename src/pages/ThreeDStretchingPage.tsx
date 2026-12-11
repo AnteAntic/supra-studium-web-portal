@@ -5,6 +5,7 @@ import { CourseStickyBar } from '@/components/ui/CourseStickyBar';
 import { CourseFooter } from '@/components/CourseFooter';
 import { CourseRecommendations } from '@/components/course/CourseRecommendations';
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 const terminiDAS = [
   { city: 'Split', date: '19.–20.09.2026.', venue: 'Centar za ortopedsku manualnu terapiju Majce & Stojanović, Žnjanska 6', eb: '05.08.2026.' },
@@ -327,7 +328,7 @@ const ThreeDStretchingPage = () => {
       path: '/3d-advanced-therapeutic-stretching',
       startDate: '2026-09-19',
       endDate: '2026-09-20',
-      priceEUR: 450,
+      priceEUR: 500,
       location: 'Split',
     }));
     setJsonLd('breadcrumb', courseBreadcrumb('3D Advanced Therapeutic Stretching', '/3d-advanced-therapeutic-stretching'));
@@ -356,7 +357,7 @@ const ThreeDStretchingPage = () => {
           { city: 'Zagreb', dates: '10.–11.10.2026.' },
           { city: 'Slavonski Brod', dates: '12.–13.12.2026.' },
         ]}
-        price="Early Bird od 450 €"
+        price="500 € · bazna cijena 500 €"
         ctaText="Prijavi se"
         ctaHref="https://tally.so/r/wA5kvD"
         theme="light"
@@ -1001,13 +1002,11 @@ const ThreeDStretchingPage = () => {
                       className="font-playfair font-semibold leading-none"
                       style={{ fontSize: '3rem', color: '#1F1D1A', letterSpacing: '-0.01em' }}
                     >
-                      450 €
+                      500 €
                     </p>
-                    <p className="text-body font-normal" style={{ color: '#B89A4F' }}>Early Bird</p>
+                    <p className="text-body font-normal" style={{ color: '#B89A4F' }}>Kotizacija</p>
                   </div>
-                  <p className="text-body-l font-normal" style={{ color: 'rgba(0,0,0,0.32)', textDecoration: 'line-through' }}>
-                    Redovna cijena: 500 €
-                  </p>
+                  <BaznaCijena iznos="500 €" />
                 </div>
                 <div style={{ borderTop: '1px solid rgba(0,0,0,0.08)', marginTop: '2.2rem' }} className="pt-7 space-y-4 mb-8">
                   {[
@@ -1079,7 +1078,7 @@ const ThreeDStretchingPage = () => {
                         {loc.venue}
                       </p>
                       <p className="text-label uppercase tracking-[0.14em] font-medium mt-1.5" style={{ color: '#B89A4F' }}>
-                        Early Bird do {loc.eb}
+                        Early Bird istekao {loc.eb}
                       </p>
                     </div>
                   ))}

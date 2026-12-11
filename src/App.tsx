@@ -25,6 +25,7 @@ import RasporedPage from "./pages/RasporedPage";
 import ThreeDStretchingPage from "./pages/ThreeDStretchingPage";
 import OUcilistuPage from "./pages/OUcilistuPage";
 import LogoProcessorPage from "./pages/LogoProcessorPage";
+import CjenikPage from "./pages/CjenikPage";
 
 const queryClient = new QueryClient();
 
@@ -55,6 +56,7 @@ const App = () => (
               <Route path="/o-ucilistu" element={<OUcilistuPage />} />
               <Route path="/prijava" element={<RegistrationPage />} />
               <Route path="/kontakt" element={<ContactPage />} />
+              <Route path="/cjenik" element={<CjenikPage />} />
               <Route path="/logo-processor" element={<LogoProcessorPage />} />
               {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
               <Route path="*" element={<NotFound />} />

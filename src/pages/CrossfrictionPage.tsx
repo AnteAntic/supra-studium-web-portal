@@ -7,6 +7,7 @@ import { CFMHero } from '@/components/CFMHero';
 import { CourseFooter } from '@/components/CourseFooter';
 import { CourseRecommendations } from '@/components/course/CourseRecommendations';
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 const CrossfrictionPage = () => {
   const scrollToProgram = () => {
@@ -51,7 +52,7 @@ const CrossfrictionPage = () => {
           { city: "Rijeka", dates: "modul 3 · 7.–8.11.2026." },
           { city: "Zagreb", dates: "modul 1 · u najavi" },
         ]}
-        price="460 € EB"
+        price="460 € EB · bazna cijena 500 €"
         ctaText="Rezerviraj mjesto"
         ctaHref="https://tally.so/r/wA5kvD"
       />
@@ -1144,6 +1145,7 @@ const CrossfrictionPage = () => {
                 <p className="text-body font-normal mb-2" style={{ color: 'rgba(0,0,0,0.30)', textDecoration: 'line-through' }}>
                   Redovna cijena: 500 €
                 </p>
+                <BaznaCijena iznos="500 €" className="mb-2" />
                 <p className="text-caption uppercase tracking-[0.16em] font-medium mb-8" style={{ color: '#B89A4F' }}>
                   Early Bird do 23.12.2026.
                 </p>
@@ -1189,6 +1191,7 @@ const CrossfrictionPage = () => {
                 <p className="text-body font-normal mb-8" style={{ color: 'rgba(255,255,255,0.25)', textDecoration: 'line-through' }}>
                   Redovna cijena: 1.500 €
                 </p>
+                <BaznaCijena iznos="1.500 €" tamno className="-mt-6 mb-8" />
                 <div style={{ borderTop: '1px solid rgba(255,255,255,0.08)' }} className="pt-7">
                   <p className="text-body-l leading-[1.82] font-normal" style={{ color: 'rgba(255,255,255,0.52)' }}>
                     Rezerviraj sva tri modula unaprijed i uštedi 210 €. CFM sustav daje punu kliničku sliku tek kada se prođe kroz sve tri razine — od palpacije do funkcionalne integracije.

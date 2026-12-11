@@ -5,6 +5,7 @@ import { CourseStickyBar } from '@/components/ui/CourseStickyBar';
 import { CourseRecommendations } from '@/components/course/CourseRecommendations';
 import { CourseFooter } from '@/components/CourseFooter';
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb, faqSchema } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 // Documentary reveal: opacity only (02_WEB_SYSTEM.md §11).
 const fadeIn = {
@@ -138,7 +139,7 @@ const faq = [
   {
     pitanje: 'Kolika je kotizacija?',
     odgovor:
-      'Early Bird kotizacija iznosi 490 €, redovna cijena je 540 €. Rezervacija se potvrđuje akontacijom od 100 €, a preostali iznos plaća se najkasnije 30 dana prije početka edukacije. Early Bird rok razlikuje se po terminu i naveden je uz svaki grad.',
+      'Early Bird kotizacija iznosi 490 €, redovna cijena je 540 € (bazna cijena 540 €). Rezervacija se potvrđuje akontacijom od 100 €, a preostali iznos plaća se najkasnije 30 dana prije početka edukacije. Early Bird rok razlikuje se po terminu i naveden je uz svaki grad.',
   },
 ];
 
@@ -183,7 +184,7 @@ const CalabashCertificationPage: React.FC = () => {
           { city: 'Zagreb', dates: '6.–7.3.2027.' },
           { city: 'Rijeka', dates: '13.–14.3.2027.' },
         ]}
-        price="Early Bird od 490 €"
+        price="Early Bird od 490 € · bazna cijena 540 €"
         ctaText="Prijavi se"
         ctaHref="https://tally.so/r/wA5kvD"
         theme="light"
@@ -833,6 +834,7 @@ const CalabashCertificationPage: React.FC = () => {
                   <p className="text-body font-normal" style={{ color: 'rgba(255,255,255,0.30)', textDecoration: 'line-through' }}>
                     Redovna cijena: 540 €
                   </p>
+                  <BaznaCijena iznos="540 €" tamno />
                 </div>
                 <div className="flex gap-10 md:gap-12 md:pb-2">
                   <div>

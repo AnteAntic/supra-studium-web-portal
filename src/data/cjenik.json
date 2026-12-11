@@ -1,0 +1,30 @@
+{
+  "_napomena": "Cjenik usluga prema Pravilniku o isticanju bazne cijene proizvoda i Pravilniku o načinu objave cjenika proizvoda (NN 132/2026). Bazna cijena = cijena na dan 10. 9. 2026. (bez popusta). Kod svake promjene cijena: povećaj brojPohrane, postavi objavljeno (GGGGMMDD_SSMM, do 11:00 na dan izmjene), staru CSV datoteku ostavi u public/cjenici/ najmanje 15 dana. Iznosi moraju odgovarati cijenama na stranicama tečajeva. Early Bird stavke imaju vrijediDo (zadnji Early Bird rok na stranici); build javlja grešku dan nakon tog roka, dok se cjenik i stranica tečaja ne ažuriraju. Ako se datoteka s istim brojem pohrane i vremenom već razlikuje, build javlja grešku: arhiva se nikad ne prepisuje.",
+  "prodavatelj": "Učilište Supra Studium",
+  "oib": "72534524726",
+  "brojPohrane": "0001",
+  "objavljeno": "20261211_1200",
+  "stavke": [
+    {"naziv": "Škola manualne terapije, Stupanj I", "cijena": 390, "posebno": false, "bazna": 390},
+    {"naziv": "Škola manualne terapije, Stupanj II", "cijena": 390, "posebno": false, "bazna": 390},
+    {"naziv": "Škola manualne terapije, Stupanj III", "cijena": 390, "posebno": false, "bazna": 390},
+    {"naziv": "Škola manualne terapije, Stupanj IV", "cijena": 390, "posebno": false, "bazna": 390},
+    {"naziv": "Škola manualne terapije, Stupanj V", "cijena": 550, "posebno": false, "bazna": 550},
+    {"naziv": "CFM Body Reset (Crossfriction funkcionalna masaža), jedan modul", "cijena": 500, "posebno": false, "bazna": 500},
+    {"naziv": "CFM Body Reset (Crossfriction funkcionalna masaža), jedan modul, Early Bird", "cijena": 460, "posebno": true, "bazna": 500, "vrijediDo": "2026-12-23"},
+    {"naziv": "CFM Body Reset (Crossfriction funkcionalna masaža), paket sva 3 modula", "cijena": 1290, "posebno": true, "bazna": 1500},
+    {"naziv": "Akupresura i Trigger Point", "cijena": 500, "posebno": false, "bazna": 500},
+    {"naziv": "Akupresura i Trigger Point, Early Bird", "cijena": 460, "posebno": true, "bazna": 500, "vrijediDo": "2026-12-23"},
+    {"naziv": "Cupping i ventuzoterapija", "cijena": 400, "posebno": false, "bazna": 400},
+    {"naziv": "Cupping i ventuzoterapija, Early Bird", "cijena": 350, "posebno": true, "bazna": 400, "vrijediDo": "2027-03-03"},
+    {"naziv": "Lomi Lomi masaža, Modul I", "cijena": 540, "posebno": false, "bazna": 540},
+    {"naziv": "Lomi Lomi masaža, Modul I, Early Bird", "cijena": 490, "posebno": true, "bazna": 540, "vrijediDo": "2026-12-23"},
+    {"naziv": "Lomi Lomi masaža, Modul II", "cijena": 540, "posebno": false, "bazna": 540},
+    {"naziv": "Lomi Lomi masaža, Modul II, Early Bird", "cijena": 490, "posebno": true, "bazna": 540, "vrijediDo": "2027-02-24"},
+    {"naziv": "Lomi Lomi masaža, oba modula", "cijena": 980, "posebno": true, "bazna": 1080},
+    {"naziv": "Kalabaš masaža (Calabash certifikacija)", "cijena": 540, "posebno": false, "bazna": 540},
+    {"naziv": "Kalabaš masaža (Calabash certifikacija), Early Bird", "cijena": 490, "posebno": true, "bazna": 540, "vrijediDo": "2027-02-01"},
+    {"naziv": "3D Advanced Therapeutic Stretching", "cijena": 500, "posebno": false, "bazna": 500},
+    {"naziv": "Klinička propedeutika", "cijena": 350, "posebno": false, "bazna": 350}
+  ]
+}

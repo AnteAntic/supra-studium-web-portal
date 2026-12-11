@@ -5,6 +5,7 @@ import { CourseStickyBar } from "@/components/ui/CourseStickyBar";
 import { CourseFooter } from "@/components/CourseFooter";
 import { CourseRecommendations } from "@/components/course/CourseRecommendations";
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb } from '@/lib/seo';
+import { BaznaCijena } from "@/components/BaznaCijena";
 
 const tehnike = [
   { naziv: "Statički cupping", opis: "Lokalizirana dekompresija tkiva. Indikacija: trigger točke, mišićni spazam, periostalne adhezije." },
@@ -108,7 +109,7 @@ const fadeUp = {
 const facts = [
   { field: "Format", value: "1 dan", detail: "10 sati kliničkog rada" },
   { field: "Lokacije", value: "Split · Zagreb", detail: "ostali gradovi na upit" },
-  { field: "Kotizacija", value: "350 €", detail: "Early Bird · materijali uključeni" },
+  { field: "Kotizacija", value: "350 €", detail: "Early Bird · bazna cijena 400 € · materijali uključeni" },
   { field: "Polaznici", value: "Do 12", detail: "individualni nadzor rada" },
 ];
 
@@ -364,7 +365,7 @@ export default function CuppingPage() {
           { city: "Split", dates: "25.10.2026." },
           { city: "Zagreb", dates: "17.4.2027." },
         ]}
-        price="Early Bird od 350 €"
+        price="Early Bird od 350 € · bazna cijena 400 €"
         ctaText="Prijavi se"
         ctaHref="https://tally.so/r/wA5kvD"
         theme="light"
@@ -773,6 +774,7 @@ export default function CuppingPage() {
                 <p className="text-body font-normal" style={{ color: "rgba(237,233,227,0.30)", textDecoration: "line-through" }}>
                   Redovna cijena: 400 €
                 </p>
+                <BaznaCijena iznos="400 €" tamno />
               </div>
               <div className="flex gap-10 md:gap-12 md:pb-2">
                 <div>
