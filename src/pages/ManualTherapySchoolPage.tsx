@@ -878,6 +878,12 @@ export default function ManualTherapySchoolPage() {
                   >
                     {t.lokacija}
                   </p>
+                  <p
+                    className="md:hidden text-body mt-1 font-normal"
+                    style={{ color: 'rgba(237,233,227,0.88)' }}
+                  >
+                    {t.datum}
+                  </p>
                 </div>
                 <p
                   className="hidden md:block text-body-s uppercase tracking-[0.08em] font-normal whitespace-nowrap"
