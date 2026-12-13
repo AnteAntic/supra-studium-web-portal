@@ -74,8 +74,8 @@ const postupnikKoraci = [
 ];
 
 const termini = [
-  { stupanj: 'Stupanj I', datum: '20.–22.11.2026.', lokacija: 'Poliklinika Medical Body Balance, Zagreb', cijena: '390 €', pdf: pdfLinks[1] },
-  { stupanj: 'Stupanj II', datum: '12.–13.12.2026.', lokacija: 'Poliklinika Medical Body Balance, Zagreb', cijena: '390 €', pdf: pdfLinks[2] },
+  { stupanj: 'Stupanj I', datum: 'Novi termin u najavi', lokacija: 'Poliklinika Medical Body Balance, Zagreb', cijena: '390 €', pdf: pdfLinks[1] },
+  { stupanj: 'Stupanj II', datum: 'Novi termin u najavi', lokacija: 'Poliklinika Medical Body Balance, Zagreb', cijena: '390 €', pdf: pdfLinks[2] },
   { stupanj: 'Stupanj III', datum: '30.–31.01.2027.', lokacija: 'Poliklinika Medical Body Balance, Zagreb', cijena: '390 €', pdf: pdfLinks[3] },
   { stupanj: 'Stupanj IV', datum: '20.–21.03.2027.', lokacija: 'Poliklinika Medical Body Balance, Zagreb', cijena: '390 €', pdf: pdfLinks[4] },
   { stupanj: 'Stupanj V', datum: '14.02.2027.', lokacija: 'Prostor bivše fizikalne terapije, Rijeka', cijena: '550 €', pdf: pdfLinks[5] },
@@ -139,8 +139,8 @@ export default function ManualTherapySchoolPage() {
       name: 'Škola manualne terapije — 5 stupnjeva',
       description: 'Škola manualne terapije kroz pet stupnjeva (99 sati) pod vodstvom dr. Aleksandra Stošića — od dijagnostičkog razmišljanja do precizne terapijske primjene.',
       path: '/skola-manualne-terapije',
-      startDate: '2026-11-20',
-      endDate: '2026-11-22',
+      startDate: '2027-01-30',
+      endDate: '2027-01-31',
       priceEUR: 390,
       location: 'Zagreb',
     }));
@@ -155,8 +155,6 @@ export default function ManualTherapySchoolPage() {
 
       <CourseStickyBar
         locations={[
-          { city: 'Stupanj I', dates: '20.–22.11.' },
-          { city: 'Stupanj II', dates: '12.–13.12.' },
           { city: 'Stupanj III', dates: '30.–31.01.' },
           { city: 'Stupanj IV', dates: '20.–21.03.' },
           { city: 'Stupanj V', dates: '14.02.2027.' },

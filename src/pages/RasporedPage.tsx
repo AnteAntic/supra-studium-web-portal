@@ -316,7 +316,7 @@ export default function RasporedPage() {
                 className="text-label uppercase tracking-[0.16em] font-normal text-center sm:text-left"
                 style={{ color: 'rgba(237,233,227,0.72)' }}
               >
-                3D · 19.9. — Cupping · 25.10. — Propedeutika · 31.10. — CFM3 · 7.11. — MT1 · 20.11. — ATP · 15.1. — Kalabaš · 20.2. — Cupping ZG · 17.4.
+                ATP · 15.1. — Kalabaš · 20.2. — Cupping ZG · 17.4.
               </span>
               <span className="hidden sm:block w-px h-3 bg-[#3a3530]" />
               <span
