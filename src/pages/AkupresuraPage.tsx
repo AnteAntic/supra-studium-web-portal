@@ -99,7 +99,7 @@ const AkupresuraPage = () => {
       <CourseStickyBar locations={[
       { city: "Split", dates: "15.–17.1.2027." },
       { city: "Zagreb", dates: "5.–7.2.2027." },
-    ]} price="Early Bird 460 € · bazna cijena 500 €" ctaText="Prijavi se" ctaHref="https://tally.so/r/wA5kvD" theme="light" />
+    ]} price="Early Bird Zagreb 460 € · bazna cijena 500 €" ctaText="Prijavi se" ctaHref="https://tally.so/r/wA5kvD" theme="light" />
 
       {/* Klinička observacija */}
       <section className="bg-white pt-24 pb-0">
@@ -819,7 +819,7 @@ const AkupresuraPage = () => {
                       Žnjanska 6
                     </p>
                     <p className="text-caption uppercase tracking-[0.14em] font-medium mt-2" style={{ color: '#B89A4F' }}>
-                      Early Bird do 01.12.2026.
+                      Early Bird istekao 01.12.2026. · kotizacija 500 €
                     </p>
                   </div>
                   <div className="pt-5" style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }}>

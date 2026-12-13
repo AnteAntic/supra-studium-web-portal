@@ -1142,9 +1142,7 @@ const CrossfrictionPage = () => {
                   Redovna cijena: 500 €
                 </p>
                 <BaznaCijena iznos="500 €" className="mb-2" />
-                <p className="text-caption uppercase tracking-[0.16em] font-medium mb-8" style={{ color: '#B89A4F' }}>
-                  Early Bird do 23.12.2026.
-                </p>
+                <div className="mb-8" />
                 <div style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }} className="pt-7 space-y-4">
                   {[
                     { bold: 'Akontacija 100 €', rest: ' za rezervaciju mjesta.' },
