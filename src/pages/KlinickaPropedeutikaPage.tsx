@@ -77,7 +77,7 @@ const faq = [
   },
   {
     q: "Hoće li se tečaj održati i u drugim gradovima?",
-    a: "Prvi termin je u Splitu, 31. listopada 2026. Termine za druge gradove objavljujemo uskoro — javi interes putem prijave i obavijestit ćemo te.",
+    a: "Nove termine objavljujemo uskoro — javi interes putem prijave i obavijestit ćemo te.",
   },
   {
     q: "Za koga je tečaj najkorisniji?",
@@ -96,7 +96,7 @@ const fadeUp = {
 const facts = [
   { field: "Trajanje", value: "1 dan", detail: "9–17 sati" },
   { field: "Format", value: "Predavanje + vježbe", detail: "samostalna anamneza i dijagnoza" },
-  { field: "Lokacija", value: "Split", detail: "ostali gradovi u najavi" },
+  { field: "Lokacija", value: "U najavi", detail: "javi interes putem prijave" },
   { field: "Polaznici", value: "Do 20", detail: "mala grupa, rad uživo" },
 ];
 
@@ -115,7 +115,7 @@ export default function KlinickaPropedeutikaPage() {
     setPageMeta({
       title: "Klinička propedeutika — procjena prije terapije | Supra Studium",
       description:
-        "Jednodnevna edukacija kliničke procjene za fizioterapeute i manualne terapeute — anamneza, fizikalni pregled, radna dijagnoza i medicinski nalaz. Split, 31.10.2026., dr. Aleksandar Stošić.",
+        "Jednodnevna edukacija kliničke procjene za fizioterapeute i manualne terapeute — anamneza, fizikalni pregled, radna dijagnoza i medicinski nalaz. Dr. Aleksandar Stošić.",
       path: "/klinicka-propedeutika",
       ogImage: "/lovable-uploads/propedeutika-hero-procjena.webp",
     });
@@ -126,9 +126,7 @@ export default function KlinickaPropedeutikaPage() {
         description:
           "Jednodnevna edukacija kliničke procjene prije terapije — anamneza, fizikalni pregled, radna dijagnoza i pisanje medicinskog nalaza, pod vodstvom dr. Aleksandra Stošića.",
         path: "/klinicka-propedeutika",
-        startDate: "2026-10-31",
         priceEUR: 350,
-        location: "Split",
       })
     );
     setJsonLd("breadcrumb", courseBreadcrumb("Klinička propedeutika", "/klinicka-propedeutika"));
@@ -199,7 +197,7 @@ export default function KlinickaPropedeutikaPage() {
                   className="text-label sm:text-caption font-normal uppercase tracking-[0.2em] sm:tracking-[0.28em] block"
                   style={{ color: "rgba(212,175,55,0.92)", textShadow: "0 1px 2px rgba(0,0,0,0.35)" }}
                 >
-                  Klinička propedeutika · Split · 2026
+                  Klinička propedeutika
                 </span>
               </motion.div>
 
@@ -322,7 +320,7 @@ export default function KlinickaPropedeutikaPage() {
       </section>
 
       <CourseStickyBar
-        locations={[{ city: "Split", dates: "31.10.2026." }]}
+        locations={[{ city: "Novi termin", dates: "u najavi" }]}
         price="350 € · bazna cijena 350 €"
         ctaText="Prijavi se"
         ctaHref="https://tally.so/r/wA5kvD"
@@ -606,7 +604,7 @@ export default function KlinickaPropedeutikaPage() {
           <motion.div variants={fadeUp} initial="hidden" whileInView="visible" viewport={{ once: true }} className="mb-12">
             <p className="text-label uppercase tracking-[0.28em] text-[#9e8a46] mb-5">Termini i kotizacija</p>
             <h2 className="font-playfair text-[#ede9e3] leading-snug mb-6 text-h2">
-              Split, 31. listopada. Prvi put u Hrvatskoj.
+              Novi termin u najavi.
             </h2>
             <p className="text-body-l leading-[1.82]" style={{ color: "rgba(237,233,227,0.60)", maxWidth: "54ch" }}>
               Jednodnevna klinička edukacija u maloj grupi — procjena, radna dijagnoza i pisanje nalaza,
@@ -636,10 +634,6 @@ export default function KlinickaPropedeutikaPage() {
               </div>
               <div className="flex gap-10 md:gap-12 md:pb-2">
                 <div>
-                  <p className="text-label uppercase tracking-[0.18em] font-normal mb-1.5" style={{ color: "rgba(201,168,50,0.75)" }}>Early Bird</p>
-                  <p className="text-body-l font-normal whitespace-nowrap" style={{ color: "rgba(237,233,227,0.88)" }}>istekao 01.10.2026.</p>
-                </div>
-                <div>
                   <p className="text-label uppercase tracking-[0.18em] font-normal mb-1.5" style={{ color: "rgba(201,168,50,0.75)" }}>Grupa</p>
                   <p className="text-body-l font-normal whitespace-nowrap" style={{ color: "rgba(237,233,227,0.88)" }}>Max. 20 polaznika</p>
                 </div>
@@ -653,18 +647,12 @@ export default function KlinickaPropedeutikaPage() {
 
             <div
               className="py-7 grid gap-5 md:gap-8 md:grid-cols-[1fr_auto] md:items-center"
-              style={{ borderTop: "1px solid rgba(237,233,227,0.08)" }}
+              style={{ borderTop: "1px solid rgba(237,233,227,0.08)", borderBottom: "1px solid rgba(237,233,227,0.08)" }}
             >
               <div>
-                <div className="flex items-baseline gap-3 mb-1.5">
-                  <p className="font-playfair font-medium text-[1.15rem] leading-tight" style={{ color: "rgba(237,233,227,0.92)" }}>Split</p>
-                  <p className="text-body-l font-normal" style={{ color: "rgba(237,233,227,0.72)" }}>31.10.2026. · 9–17h</p>
-                </div>
-                <p className="text-body font-normal leading-[1.6] mb-2" style={{ color: "rgba(237,233,227,0.42)" }}>
-                  Centar za ortopedsku manualnu terapiju Majce &amp; Stojanović, Žnjanska 6, Split
-                </p>
-                <p className="text-label uppercase tracking-[0.14em] font-medium" style={{ color: "#c9a832" }}>
-                  Early Bird istekao 01.10.2026.
+                <p className="font-playfair font-medium text-[1.15rem] leading-tight mb-1.5" style={{ color: "rgba(237,233,227,0.92)" }}>Novi termin u najavi</p>
+                <p className="text-body font-normal leading-[1.6]" style={{ color: "rgba(237,233,227,0.42)" }}>
+                  Javi interes putem prijave i obavijestit ćemo te.
                 </p>
               </div>
               <a
@@ -673,30 +661,15 @@ export default function KlinickaPropedeutikaPage() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center bg-[#c9a832]/90 hover:bg-[#c9a832] text-[#1F1D1A] text-caption uppercase tracking-[0.12em] font-medium px-6 py-2.5 rounded-sm transition-colors duration-500 md:justify-self-end"
               >
-                Prijavi se
+                Prijavi interes
               </a>
-            </div>
-
-            <div
-              className="py-7 grid gap-2 md:grid-cols-[1fr_auto] md:items-center"
-              style={{ borderTop: "1px solid rgba(237,233,227,0.08)", borderBottom: "1px solid rgba(237,233,227,0.08)" }}
-            >
-              <div>
-                <div className="flex items-baseline gap-3 mb-1.5">
-                  <p className="font-playfair font-medium text-[1.15rem] leading-tight" style={{ color: "rgba(237,233,227,0.55)" }}>Ostali gradovi</p>
-                  <p className="text-body-l font-normal" style={{ color: "rgba(237,233,227,0.45)" }}>u najavi</p>
-                </div>
-                <p className="text-body font-normal leading-[1.6]" style={{ color: "rgba(237,233,227,0.42)" }}>
-                  Termine za druge gradove objavljujemo uskoro — javi interes putem prijave.
-                </p>
-              </div>
             </div>
           </motion.div>
 
           {/* Rok prijave */}
           <motion.div variants={fadeUp} initial="hidden" whileInView="visible" custom={0.16} viewport={{ once: true }} className="mb-16">
             <p className="text-body leading-[1.65] font-normal" style={{ color: "rgba(237,233,227,0.42)" }}>
-              Early Bird rok istekao je 01.10.2026. Prijave se u pravilu zatvaraju
+              Prijave se u pravilu zatvaraju
               najkasnije 30 dana prije termina kako bismo na vrijeme organizirali održavanje tečaja.
             </p>
             <p className="text-body leading-[1.65] font-normal mt-2" style={{ color: "rgba(237,233,227,0.42)" }}>

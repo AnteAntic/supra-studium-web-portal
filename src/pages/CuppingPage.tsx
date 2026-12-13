@@ -20,7 +20,6 @@ const tehnike = [
 ];
 
 const termini = [
-  { grad: "Split", datum: "25.10.2026.", lokacija: "Centar za ortopedsku manualnu terapiju Majce & Stojanović, Žnjanska 6", earlyBird: "10.09.2026." },
   { grad: "Zagreb", datum: "17.04.2027.", lokacija: "Poliklinika Medical Body Balance, Frane Kesterčaneka 2b", earlyBird: "03.03.2027." },
 ];
 
@@ -108,7 +107,7 @@ const fadeUp = {
 
 const facts = [
   { field: "Format", value: "1 dan", detail: "10 sati kliničkog rada" },
-  { field: "Lokacije", value: "Split · Zagreb", detail: "ostali gradovi na upit" },
+  { field: "Lokacije", value: "Zagreb", detail: "ostali gradovi na upit" },
   { field: "Kotizacija", value: "350 €", detail: "Early Bird · bazna cijena 400 € · materijali uključeni" },
   { field: "Polaznici", value: "Do 12", detail: "individualni nadzor rada" },
 ];
@@ -127,7 +126,7 @@ export default function CuppingPage() {
     window.scrollTo(0, 0);
     setPageMeta({
       title: 'Cupping & Ventuzoterapija — 9 kliznih tehnika | Supra Studium',
-      description: 'Klinički cupping tečaj: 9 kliznih tehnika, vakuumski Pin & Stretch, limfodrenažni i anti-age protokol. 1 dan, do 12 polaznika. Split i Zagreb.',
+      description: 'Klinički cupping tečaj: 9 kliznih tehnika, vakuumski Pin & Stretch, limfodrenažni i anti-age protokol. 1 dan, do 12 polaznika. Zagreb.',
       path: '/cupping-terapija',
       ogImage: '/lovable-uploads/cup-hero-vakuum.webp',
     });
@@ -135,9 +134,9 @@ export default function CuppingPage() {
       name: 'Cupping & Ventuzoterapija',
       description: 'Jednodnevni klinički cupping tečaj: 9 kliznih tehnika, vakuumski Pin & Stretch, limfodrenažni i anti-age protokol.',
       path: '/cupping-terapija',
-      startDate: '2026-10-25',
+      startDate: '2027-04-17',
       priceEUR: 350,
-      location: 'Split',
+      location: 'Zagreb',
     }));
     setJsonLd('breadcrumb', courseBreadcrumb('Cupping & Ventuzoterapija', '/cupping-terapija'));
   }, []);
@@ -362,7 +361,6 @@ export default function CuppingPage() {
 
       <CourseStickyBar
         locations={[
-          { city: "Split", dates: "25.10.2026." },
           { city: "Zagreb", dates: "17.4.2027." },
         ]}
         price="Early Bird od 350 € · bazna cijena 400 €"

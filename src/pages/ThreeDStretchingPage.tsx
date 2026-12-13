@@ -7,13 +7,6 @@ import { CourseRecommendations } from '@/components/course/CourseRecommendations
 import { setPageMeta, setJsonLd, courseSchema, courseBreadcrumb } from '@/lib/seo';
 import { BaznaCijena } from "@/components/BaznaCijena";
 
-const terminiDAS = [
-  { city: 'Split', date: '19.–20.09.2026.', venue: 'Centar za ortopedsku manualnu terapiju Majce & Stojanović, Žnjanska 6', eb: '05.08.2026.' },
-  { city: 'Rijeka', date: '26.–27.09.2026.', venue: 'Udruga Eterico, Zdravka Kučića 39', eb: '11.08.2026.' },
-  { city: 'Zagreb', date: '10.–11.10.2026.', venue: 'Poliklinika Medical Body Balance, Frane Kesterčaneka 2b', eb: '25.08.2026.' },
-  { city: 'Slavonski Brod', date: '12.–13.12.2026.', venue: 'HK Studio, Naselje Slavonija 1', eb: '29.10.2026.' },
-];
-
 const bonusiDAS: { n: string; title: string; note: string; bullets?: string[]; disclaimer?: string }[] = [
   {
     n: '01',
@@ -326,10 +319,7 @@ const ThreeDStretchingPage = () => {
       name: '3D Advanced Therapeutic Stretching',
       description: 'Dvodnevna edukacija terapijskog stretchinga kao kliničkog alata (16 sati) s dr. Awudijem — mobilnost, kompenzacijski obrasci i odgovor tkiva na pokret.',
       path: '/3d-advanced-therapeutic-stretching',
-      startDate: '2026-09-19',
-      endDate: '2026-09-20',
       priceEUR: 500,
-      location: 'Split',
     }));
     setJsonLd('breadcrumb', courseBreadcrumb('3D Advanced Therapeutic Stretching', '/3d-advanced-therapeutic-stretching'));
     return () => { document.title = 'Supra Studium — Kliničke edukacije za terapeute'; };
@@ -351,12 +341,7 @@ const ThreeDStretchingPage = () => {
       <FactsBand />
 
       <CourseStickyBar
-        locations={[
-          { city: 'Split', dates: '19.–20.9.2026.' },
-          { city: 'Rijeka', dates: '26.–27.9.2026.' },
-          { city: 'Zagreb', dates: '10.–11.10.2026.' },
-          { city: 'Slavonski Brod', dates: '12.–13.12.2026.' },
-        ]}
+        locations={[{ city: 'Novi termin', dates: 'u najavi' }]}
         price="500 € · bazna cijena 500 €"
         ctaText="Prijavi se"
         ctaHref="https://tally.so/r/wA5kvD"
@@ -1060,28 +1045,14 @@ const ThreeDStretchingPage = () => {
                   Termini i lokacije
                 </p>
                 <div>
-                  {terminiDAS.map((loc, i) => (
-                    <div
-                      key={i}
-                      className="py-5"
-                      style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }}
-                    >
-                      <div className="flex items-baseline justify-between mb-1.5">
-                        <p className="font-playfair font-medium leading-tight" style={{ fontSize: '1.0625rem', color: '#1F1D1A' }}>
-                          {loc.city}
-                        </p>
-                        <p className="text-caption font-normal" style={{ color: 'rgba(0,0,0,0.35)', letterSpacing: '0.01em' }}>
-                          {loc.date}
-                        </p>
-                      </div>
-                      <p className="text-body font-normal" style={{ color: 'rgba(0,0,0,0.42)' }}>
-                        {loc.venue}
-                      </p>
-                      <p className="text-label uppercase tracking-[0.14em] font-medium mt-1.5" style={{ color: '#B89A4F' }}>
-                        Early Bird istekao {loc.eb}
-                      </p>
-                    </div>
-                  ))}
+                  <div className="py-5" style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }}>
+                    <p className="font-playfair font-medium leading-tight mb-1.5" style={{ fontSize: '1.0625rem', color: '#1F1D1A' }}>
+                      Novi termin u najavi
+                    </p>
+                    <p className="text-body font-normal" style={{ color: 'rgba(0,0,0,0.42)' }}>
+                      Za interes i pitanja javite se na info@uciliste-suprastudium.hr ili 095 855 89 53.
+                    </p>
+                  </div>
                   <div style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }} />
                 </div>
               </motion.div>
@@ -1327,7 +1298,7 @@ const ThreeDStretchingPage = () => {
                   </AccordionTrigger>
                   <AccordionContent className="pb-8">
                     <p className="text-body-l leading-[1.92] font-normal" style={{ color: '#5F5A52', maxWidth: '56ch' }}>
-                      Prijava se vrši putem online obrasca. Termini: Split (19.–20.09.2026., Centar za ortopedsku manualnu terapiju Majce & Stojanović), Rijeka (26.–27.09.2026., Udruga Eterico), Zagreb (10.–11.10.2026., Poliklinika Medical Body Balance) i Slavonski Brod (12.–13.12.2026., HK Studio). Rezervacija se potvrđuje akontacijom od 100 €. Za pitanja: info@uciliste-suprastudium.hr ili 095 855 89 53.
+                      Prijava se vrši putem online obrasca. Nove termine objavljujemo uskoro. Rezervacija se potvrđuje akontacijom od 100 €. Za pitanja: info@uciliste-suprastudium.hr ili 095 855 89 53.
                     </p>
                   </AccordionContent>
                 </AccordionItem>

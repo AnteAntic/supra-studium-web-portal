@@ -31,10 +31,7 @@ const CrossfrictionPage = () => {
       name: 'CFM Body Reset Method — Crossfriction funkcionalna masaža',
       description: 'Dvodnevna edukacija metodologije palpacije i funkcionalnog razmišljanja — logika tkivnog odgovora u kliničkoj praksi.',
       path: '/crossfriction-funkcionalna-masaza',
-      startDate: '2026-11-07',
-      endDate: '2026-11-08',
       priceEUR: 460,
-      location: 'Rijeka',
     }));
     setJsonLd('breadcrumb', courseBreadcrumb('CFM Body Reset Method', '/crossfriction-funkcionalna-masaza'));
   }, []);
@@ -49,7 +46,6 @@ const CrossfrictionPage = () => {
 
       <CourseStickyBar
         locations={[
-          { city: "Rijeka", dates: "modul 3 · 7.–8.11.2026." },
           { city: "Zagreb", dates: "modul 1 · u najavi" },
         ]}
         price="460 € EB · bazna cijena 500 €"
@@ -1223,11 +1219,11 @@ const CrossfrictionPage = () => {
                   Termini i lokacije
                 </p>
                 <p className="text-body-l leading-[1.78] font-normal mb-7" style={{ color: '#5F5A52' }}>
-                  CFM se izvodi u dvije grupe — riječka je već u tijeku, zagrebačka kreće od prvog modula.
+                  CFM se izvodi u grupama u Rijeci i Zagrebu — nove termine objavljujemo uskoro.
                 </p>
                 <div>
                   {[
-                    { city: 'Rijeka', status: 'Grupa u tijeku', note: 'Sljedeće: modul 3 · 7.–8.11.2026.', mjesto: 'Udruga Eterico, Zdravka Kučića 39' },
+                    { city: 'Rijeka', status: 'U najavi', note: 'Novi termin u najavi', mjesto: 'Udruga Eterico, Zdravka Kučića 39' },
                     { city: 'Zagreb', status: 'U najavi', note: 'Modul 1 · termin u najavi', mjesto: 'Poliklinika Medical Body Balance · 9–17 h' },
                   ].map((loc, i) => (
                     <div key={i} className="py-5" style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }}>
@@ -1415,7 +1411,7 @@ const CrossfrictionPage = () => {
                   </AccordionTrigger>
                   <AccordionContent className="pb-8">
                     <p className="text-body-l leading-[1.92] font-normal" style={{ color: '#5F5A52', maxWidth: '56ch' }}>
-                      CFM se izvodi u dvije grupe. Riječka grupa je u tijeku — sljedeći je modul 3 (7.–8.11.2026., Udruga Eterico, Rijeka). Zagrebačka grupa (modul 1) je u najavi — termin objavljujemo uskoro (Poliklinika Medical Body Balance, Frane Kesterčaneka 2b). Edukacije se povremeno organiziraju i u Slavonskom Brodu te Splitu prema interesu.
+                      CFM se izvodi u Rijeci (Udruga Eterico) i Zagrebu (Poliklinika Medical Body Balance, Frane Kesterčaneka 2b) — nove termine objavljujemo uskoro. Edukacije se povremeno organiziraju i u Slavonskom Brodu te Splitu prema interesu.
                     </p>
                   </AccordionContent>
                 </AccordionItem>

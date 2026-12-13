@@ -47,13 +47,6 @@ const kotizacijaData = [
 const termini = [
   {
     modul: 'Modul 1',
-    grad: 'Split',
-    datum: '14.–15.11.2026.',
-    lokacija: 'Centar za ortopedsku manualnu terapiju Majce & Stojanović, Žnjanska 6',
-    earlyBird: '30.09.2026.',
-  },
-  {
-    modul: 'Modul 1',
     grad: 'Rijeka',
     datum: '13.–14.02.2027.',
     lokacija: 'Udruga Eterico, Ul. Zdravka Kučića 39',
@@ -140,12 +133,12 @@ const faq = [
   {
     pitanje: 'Gdje i kada se edukacija održava?',
     odgovor:
-      'Modul 1 održava se u Splitu (14.–15.11.2026., Centar za ortopedsku manualnu terapiju Majce & Stojanović, Žnjanska 6) i Rijeci (13.–14.02.2027., Udruga Eterico, Ul. Zdravka Kučića 39). Modul 2 održava se u Zagrebu (10.–11.04.2027., Poliklinika Medical Body Balance, Frane Kesterčaneka 2b).',
+      'Modul 1 održava se u Rijeci (13.–14.02.2027., Udruga Eterico, Ul. Zdravka Kučića 39). Modul 2 održava se u Zagrebu (10.–11.04.2027., Poliklinika Medical Body Balance, Frane Kesterčaneka 2b).',
   },
   {
     pitanje: 'Organiziraju li se tečajevi i u drugim gradovima?',
     odgovor:
-      'Modul 1 trenutno se održava u Splitu i Rijeci, a Modul 2 u Zagrebu. Za termine izvan objavljenog rasporeda javite se na info@uciliste-suprastudium.hr.',
+      'Modul 1 trenutno se održava u Rijeci, a Modul 2 u Zagrebu. Za termine izvan objavljenog rasporeda javite se na info@uciliste-suprastudium.hr.',
   },
 ];
 
@@ -164,18 +157,18 @@ const LomiLomiPage: React.FC = () => {
   useEffect(() => {
     setPageMeta({
       title: 'Lomi Lomi masaža — Ancient Wave | Supra Studium',
-      description: 'Ancient Wave Lomi Lomi — havajska tehnika u kojoj ritam, dah i pokret čine jednu sekvencu. Modul 1 u Splitu i Rijeci, Modul 2 u Zagrebu, s dr. Awudijem Atitsogbuijem.',
+      description: 'Ancient Wave Lomi Lomi — havajska tehnika u kojoj ritam, dah i pokret čine jednu sekvencu. Modul 1 u Rijeci, Modul 2 u Zagrebu, s dr. Awudijem Atitsogbuijem.',
       path: '/lomi-lomi',
       ogImage: '/videos/lomi-hero-poster.jpg',
     });
     setJsonLd('course', courseSchema({
       name: 'Lomi Lomi masaža — Ancient Wave',
-      description: 'Dvomodulna certifikacija havajske Lomi Lomi tehnike (Ancient Wave) s dr. Awudijem Atitsogbuijem — ritam, dah i pokret u jednoj sekvenci. Modul 1: Split i Rijeka. Modul 2: Zagreb.',
+      description: 'Dvomodulna certifikacija havajske Lomi Lomi tehnike (Ancient Wave) s dr. Awudijem Atitsogbuijem — ritam, dah i pokret u jednoj sekvenci. Modul 1: Rijeka. Modul 2: Zagreb.',
       path: '/lomi-lomi',
-      startDate: '2026-11-14',
-      endDate: '2026-11-15',
+      startDate: '2027-02-13',
+      endDate: '2027-02-14',
       priceEUR: 490,
-      location: 'Split',
+      location: 'Rijeka',
     }));
     setJsonLd('breadcrumb', courseBreadcrumb('Lomi Lomi masaža', '/lomi-lomi'));
     setJsonLd('faq', faqSchema(faq.map((f) => ({ question: f.pitanje, answer: f.odgovor }))));
@@ -186,7 +179,6 @@ const LomiLomiPage: React.FC = () => {
 
       <CourseStickyBar
         locations={[
-          { city: 'Split', stage: 'Modul 1', dates: '14.–15.11.' },
           { city: 'Rijeka', stage: 'Modul 1', dates: '13.–14.2.' },
           { city: 'Zagreb', stage: 'Modul 2', dates: '10.–11.4.' },
         ]}
@@ -379,7 +371,7 @@ const LomiLomiPage: React.FC = () => {
             {[
               { label: 'Format', value: 'Modul 1 + Modul 2' },
               { label: 'Voditelj', value: 'Dr. Awudi Atitsogbui' },
-              { label: 'Prvi termin', value: 'Split · 14.–15.11.2026.' },
+              { label: 'Sljedeći termin', value: 'Rijeka · 13.–14.02.2027.' },
               { label: 'Završetak', value: 'Certifikat Supra Studium' },
             ].map(item => (
               <div
@@ -853,7 +845,7 @@ const LomiLomiPage: React.FC = () => {
                 Termini i kotizacija
               </p>
               <h2 className="font-playfair font-semibold leading-[1.22] text-h2" style={{ color: 'rgba(255,255,255,0.88)' }}>
-                Modul 1 u Splitu i Rijeci.<br />
+                Modul 1 u Rijeci.<br />
                 Modul 2 u Zagrebu.
               </h2>
             </motion.div>

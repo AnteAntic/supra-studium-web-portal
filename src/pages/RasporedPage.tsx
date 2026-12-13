@@ -125,7 +125,7 @@ export default function RasporedPage() {
   useEffect(() => {
     window.scrollTo(0, 0);
     setPageMeta({
-      title: 'Raspored edukacija 2026 | Supra Studium',
+      title: 'Raspored edukacija 2027 | Supra Studium',
       description: 'Pregled svih termina kliničkih edukacija Supra Studium — Zagreb, Split, Rijeka. Manualna terapija, CFM, akupresura, cupping, Lomi Lomi i kalabaš.',
       path: '/raspored',
       ogImage: '/lovable-uploads/raspored-hero-edukacija.webp',
@@ -249,7 +249,7 @@ export default function RasporedPage() {
                   className="text-body-l font-normal leading-[1.6]"
                   style={{ color: 'rgba(255,255,255,0.90)', textShadow: '0 1px 3px rgba(0,0,0,0.55)' }}
                 >
-                  Svi termini potvrđeni — rujan 2026. do travnja 2027.
+                  Svi termini potvrđeni — siječanj – travanj 2027.
                 </p>
               </motion.div>
 
@@ -291,7 +291,7 @@ export default function RasporedPage() {
                   onMouseLeave={e => (e.currentTarget.style.color = 'rgba(255,255,255,0.72)')}
                   onClick={e => { e.preventDefault(); document.getElementById('jesen-2026')?.scrollIntoView({ behavior: 'smooth' }); }}
                 >
-                  — Raspored 2026–2027
+                  — Raspored 2027
                 </a>
               </motion.div>
 
@@ -520,16 +520,12 @@ export default function RasporedPage() {
           >
             <p className="text-label uppercase tracking-[0.28em] text-[#9e8a46] mb-4">Raspored</p>
             <h2 className="font-playfair text-[#ede9e3] leading-[1.2] text-h2">
-              Jesen 2026. — Proljeće 2027.
+              Zima — Proljeće 2027.
             </h2>
           </motion.div>
 
           <div className="space-y-px bg-[#201e1a] max-w-2xl">
             {[
-              { month: 'Rujan',    code: '09', year: '2026', status: 'Termini potvrđeni.', sub: '3D Stretching (Split) · 19.–20.9. — 3D Stretching (Rijeka) · 26.–27.9.' },
-              { month: 'Listopad', code: '10', year: '2026', status: 'Termini potvrđeni.', sub: '3D Stretching (Zagreb) · 10.–11.10. — Cupping (Split) · 25.10. — Klinička propedeutika (Split) · 31.10.' },
-              { month: 'Studeni',  code: '11', year: '2026', status: 'Termini potvrđeni.', sub: 'CFM 3 (Rijeka) · 7.–8.11. — Lomi Lomi (Split) · 14.–15.11. — MT1 · 20.–22.11.' },
-              { month: 'Prosinac', code: '12', year: '2026', status: 'Termini potvrđeni.', sub: 'MT2 · 12.–13.12. — 3D Stretching (Slavonski Brod) · 12.–13.12.' },
               { month: 'Siječanj', code: '01', year: '2027', status: 'Termini potvrđeni.', sub: 'ATP (Split) · 15.–17.01. — MT3 · 30.–31.01.' },
               { month: 'Veljača',  code: '02', year: '2027', status: 'Termini potvrđeni.', sub: 'Lomi Lomi (Rijeka) · 13.–14.02. — ATP (Zagreb) · 5.–7.02. — MT5 Advanced (Rijeka) · 14.02. — Kalabaš (Split) · 20.–21.02.' },
               { month: 'Ožujak',   code: '03', year: '2027', status: 'Termini potvrđeni.', sub: 'Kalabaš (Zagreb) · 6.–7.03. — Kalabaš (Rijeka) · 13.–14.03. — MT4 · 20.–21.03.' },
