@@ -62,10 +62,10 @@ const AkupresuraPage = () => {
       name: 'Akupresura & Trigger Point Terapija',
       description: 'Trodnevna klinička edukacija akupresure i trigger point metode za terapeute — obrazac boli, palpacija, lokalna i distalna točka.',
       path: '/akupresura-trigger-point',
-      startDate: '2027-01-15',
-      endDate: '2027-01-17',
+      startDate: '2027-02-05',
+      endDate: '2027-02-07',
       priceEUR: 460,
-      location: 'Centar za ortopedsku manualnu terapiju Majce & Stojanović, Split',
+      location: 'Poliklinika Medical Body Balance, Zagreb',
     }));
     setJsonLd('breadcrumb', courseBreadcrumb('Akupresura & Trigger Point', '/akupresura-trigger-point'));
   }, []);
@@ -80,7 +80,7 @@ const AkupresuraPage = () => {
   };
   return <div className="min-h-screen bg-white">
       <CourseHero
-        category="Akupresura & Trigger Point Terapija · Zagreb & Split"
+        category="Akupresura & Trigger Point Terapija · Zagreb"
         headline={<>Tkivo uvijek daje odgovor.<br />Znaš li ga pročitati?</>}
         subheadline="Akupresura i trigger point terapija za terapeute koji žele preciznije čitati reakciju tkiva, obrazac boli i promjenu pod pritiskom."
         videoSrc="https://www.dropbox.com/scl/fi/zu7uftbbxjg619w0j4r2s/atpt_hero-background.mp4?rlkey=53arhybzq615h8bvnx1ewqj51&raw=1"
@@ -97,7 +97,6 @@ const AkupresuraPage = () => {
 
       {/* Unified Sticky Bar */}
       <CourseStickyBar locations={[
-      { city: "Split", dates: "15.–17.1.2027." },
       { city: "Zagreb", dates: "5.–7.2.2027." },
     ]} price="Early Bird Zagreb 460 € · bazna cijena 500 €" ctaText="Prijavi se" ctaHref="https://tally.so/r/wA5kvD" theme="light" />
 
@@ -812,17 +811,7 @@ const AkupresuraPage = () => {
                   <p className="text-label uppercase tracking-[0.24em] font-normal mb-5" style={{ color: '#B89A4F' }}>
                     Termini i lokacije
                   </p>
-                  <div className="mb-5">
-                    <p className="text-body-l leading-[1.75] font-normal" style={{ color: '#3D3A35' }}>
-                      15.–17.01.2027. · Split<br />
-                      <span style={{ fontWeight: 500, color: '#1F1D1A' }}>Centar za ortopedsku manualnu terapiju Majce &amp; Stojanović</span><br />
-                      Žnjanska 6
-                    </p>
-                    <p className="text-caption uppercase tracking-[0.14em] font-medium mt-2" style={{ color: '#B89A4F' }}>
-                      Early Bird istekao 01.12.2026. · kotizacija 500 €
-                    </p>
-                  </div>
-                  <div className="pt-5" style={{ borderTop: '1px solid rgba(0,0,0,0.07)' }}>
+                  <div>
                     <p className="text-body-l leading-[1.75] font-normal" style={{ color: '#3D3A35' }}>
                       5.–7.02.2027. · Zagreb<br />
                       <span style={{ fontWeight: 500, color: '#1F1D1A' }}>Poliklinika Medical Body Balance</span><br />
@@ -939,7 +928,6 @@ const AkupresuraPage = () => {
                 </AccordionTrigger>
                 <AccordionContent className="pb-8">
                   <p className="text-body-l leading-[1.85]" style={{ color: '#5F5A52' }}>
-                    Split: 15.–17. siječnja 2027. — Centar za ortopedsku manualnu terapiju Majce &amp; Stojanović, Žnjanska 6.<br />
                     Zagreb: 5.–7. veljače 2027. — Poliklinika Medical Body Balance, Frane Kesterčaneka 2b.
                   </p>
                   <p className="text-body-l leading-[1.8] mt-3" style={{ color: '#5F5A52' }}>

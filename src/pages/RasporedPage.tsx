@@ -526,7 +526,7 @@ export default function RasporedPage() {
 
           <div className="space-y-px bg-[#201e1a] max-w-2xl">
             {[
-              { month: 'Siječanj', code: '01', year: '2027', status: 'Termini potvrđeni.', sub: 'ATP (Split) · 15.–17.01. — MT3 · 30.–31.01.' },
+              { month: 'Siječanj', code: '01', year: '2027', status: 'Termini potvrđeni.', sub: 'MT3 · 30.–31.01.' },
               { month: 'Veljača',  code: '02', year: '2027', status: 'Termini potvrđeni.', sub: 'Lomi Lomi (Rijeka) · 13.–14.02. — ATP (Zagreb) · 5.–7.02. — MT5 Advanced (Rijeka) · 14.02. — Kalabaš (Split) · 20.–21.02.' },
               { month: 'Ožujak',   code: '03', year: '2027', status: 'Termini potvrđeni.', sub: 'Kalabaš (Zagreb) · 6.–7.03. — Kalabaš (Rijeka) · 13.–14.03. — MT4 · 20.–21.03.' },
               { month: 'Travanj',  code: '04', year: '2027', status: 'Termini potvrđeni.', sub: 'Lomi Lomi (Modul 2) · 10.–11.04. — Cupping (Zagreb) · 17.04. — Procjena posture (Zagreb) · 18.04.' },
